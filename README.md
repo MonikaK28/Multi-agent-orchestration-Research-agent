@@ -231,12 +231,4 @@ The container starts Uvicorn on `0.0.0.0` and reads the port from the `PORT` env
 - [ ] Unit tests with mocked LLM and search calls
 - [ ] Migrate to the `langchain-tavily` package (the community tool is deprecated)
 
----
 
-## Contributing
-
-Issues and pull requests are welcome. Please open an issue first to discuss significant changes.
-
-## License
-
-No license has been specified yet. Consider adding one (for example MIT) before sharing the project publicly.
